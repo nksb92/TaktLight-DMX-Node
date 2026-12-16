@@ -1,0 +1,26 @@
+Qty,Designators,Value,Footprint,LCSC,JLCPCB_Tier,DNP,Notes
+1,J1,EXT_5V_POE,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",DNP,DNP (THT),Yes,"External 5V / PoE splitter input (+5V Pin 1, GND Pin 2)"
+1,F1,1A_PTC,Fuse:Fuse_1206_3216Metric,C20800,Extended,No,1A 1206 resettable polyfuse
+2,"D1, D13",SS34,Diode_SMD:D_SMA,C8678,Basic,No,External 5V OR-ing Schottky to 5V_DMX + VSYS
+9,"C1, C4, C8, C9, C13, C14, C18, C19, C23",10uF,Capacitor_SMD:C_0805_2012Metric,C15850,Basic,No,5V_DMX bulk decoupling
+14,"C2, C3, C5, C6, C7, C10, C11, C12, C15, C16, C17, C20, C21, C22",100nF,Capacitor_SMD:C_0603_1608Metric,C14663,Basic,No,5V_DMX bulk decoupling
+1,R1,1k,Resistor_SMD:R_0603_1608Metric,C21190,Basic,No,5V power LED current limit
+1,D2,PWR_GREEN,LED_SMD:LED_0603_1608Metric,C72043,Basic,No,5V power Emerald Green 0603 LED
+6,"R2, R3, R4, R5, R6, R7",330,Resistor_SMD:R_0603_1608Metric,C23138,Basic,No,U1_ACT 330R current limit (3.3V)
+1,D3,U1_ACT,LED_SMD:LED_0603_1608Metric,C72043,Basic,No,U1_ACT 0603 LED
+1,D4,U2_ACT,LED_SMD:LED_0603_1608Metric,C72043,Basic,No,U2_ACT 0603 LED
+1,D5,U3_ACT,LED_SMD:LED_0603_1608Metric,C72043,Basic,No,U3_ACT 0603 LED
+1,D6,U4_ACT,LED_SMD:LED_0603_1608Metric,C72043,Basic,No,U4_ACT 0603 LED
+1,D7,STAT_GRN,LED_SMD:LED_0603_1608Metric,C72043,Basic,No,STAT_GRN 0603 LED
+1,D8,STAT_RED,LED_SMD:LED_0603_1608Metric,C2286,Basic,No,STAT_RED 0603 LED
+1,SW1,CFG_BTN,DMX-Node-4:SW_TS-1187A_5.1x5.1mm,C318888,Basic,No,GP22 config/reset 4-pad 5.1x5.1mm SMD tactile switch
+9,"R28, R8, R9, R13, R14, R18, R19, R23, R24",10k,Resistor_SMD:R_0603_1608Metric,C25804,Basic,No,SW1 external 10k pull-up to 3.3V
+1,U1,Pico2_W6100_Socket,DMX-Node-4:Pico_2x20_Carrier,DNP,DNP (THT 2x20 Header),Yes,2x 1x20-pin 2.54mm female headers; 80mm W6100 PCB + 4.5mm RJ45 overhang; 4x M2.2 NPTH
+4,"U2, U3, U4, U5",CA-IS3092VW,Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm,C7422574,Extended,No,"Universe 1 isolated RS-485 + DC-DC (5V VCC, 3.3V VCCL, 5V/130mA VISO)"
+8,"R10, R11, R15, R16, R20, R21, R25, R26",680,Resistor_SMD:R_0603_1608Metric,C23177,Basic,No,CH1 RDM fail-safe pull-up (A to 5V VISO)
+4,"R12, R17, R22, R27",120,Resistor_SMD:R_1206_3216Metric,C17901,Basic,No,CH1 120R 0.25W 1206 DMX termination
+4,"D9, D10, D11, D12",SM712,Package_TO_SOT_SMD:SOT-23,C2827658,Extended,No,CH1 asymmetric -7V/+12V RS-485 TVS array
+1,J2,DMX_OUT_1,Connector_Audio:Jack_XLR_Neutrik_NC3FAH_Horizontal,DNP,DNP (THT 3-pin XLR),Yes,Universe 1 right-angle 3-pin PCB XLR (NC3FAH / generic)
+1,J3,DMX_OUT_2,Connector_Audio:Jack_XLR_Neutrik_NC3FAH_Horizontal,DNP,DNP (THT 3-pin XLR),Yes,Universe 2 right-angle 3-pin PCB XLR (NC3FAH / generic)
+1,J4,DMX_OUT_3,Connector_Audio:Jack_XLR_Neutrik_NC3FAH_Horizontal,DNP,DNP (THT 3-pin XLR),Yes,Universe 3 right-angle 3-pin PCB XLR (NC3FAH / generic)
+1,J5,DMX_OUT_4,Connector_Audio:Jack_XLR_Neutrik_NC3FAH_Horizontal,DNP,DNP (THT 3-pin XLR),Yes,Universe 4 right-angle 3-pin PCB XLR (NC3FAH / generic)

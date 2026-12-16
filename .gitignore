@@ -1,0 +1,18 @@
+# KiCad backups, locks & local UI state
+*-backups/
+*.kicad_prl
+~*.lck
+*.lck
+fp-info-cache
+
+# Autorouter & temporary exports
+*.dsn
+*.ses
+*.rules
+*.bak
+*-cache.lib
+*-rescue.*
+
+# Generated check reports (regenerate on demand)
+ERC.rpt
+DRC.rpt

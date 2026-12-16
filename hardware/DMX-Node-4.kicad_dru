@@ -1,0 +1,11 @@
+(version 1)
+
+(rule "DMX_Isolation_Logic_To_Isolated"
+  (constraint clearance (min 2.5mm))
+  (condition "(A.hasNetclass('DMX_Iso_Ch1') || A.hasNetclass('DMX_Iso_Ch2') || A.hasNetclass('DMX_Iso_Ch3') || A.hasNetclass('DMX_Iso_Ch4')) && (B.hasNetclass('Power_5V_Main') || B.hasNetclass('Power_3V3_Logic') || B.hasNetclass('DMX_Logic') || B.hasNetclass('UI_LED_BTN'))")
+)
+
+(rule "DMX_Isolation_Inter_Channel"
+  (constraint clearance (min 2.5mm))
+  (condition "(A.hasNetclass('DMX_Iso_Ch1') && (B.hasNetclass('DMX_Iso_Ch2') || B.hasNetclass('DMX_Iso_Ch3') || B.hasNetclass('DMX_Iso_Ch4'))) || (A.hasNetclass('DMX_Iso_Ch2') && (B.hasNetclass('DMX_Iso_Ch3') || B.hasNetclass('DMX_Iso_Ch4'))) || (A.hasNetclass('DMX_Iso_Ch3') && B.hasNetclass('DMX_Iso_Ch4'))")
+)
