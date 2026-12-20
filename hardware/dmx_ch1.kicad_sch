@@ -1,897 +1,5529 @@
 (kicad_sch
-  (version 20250114)
-  (generator "eeschema")
-  (generator_version "9.0")
-  (uuid "d38d5a45-8a55-459c-986b-8ce67f60f051")
-  (paper "A4")
-  (title_block
-    (title "DMX-Node-4 Rev 1.1 — Universe 1 Isolated 5V DMX512 / RDM Driver")
-    (date "2026-12-16")
-    (rev "1.1")
-    (company "Another German Engineer / TaktLight")
-    (comment 1 "Page 2 of 5 | CA-IS3092VW (Pin 7=VCCL +3V3, Pin 15=GNDB, Pin 16=VISO 5V/130mA)")
-    (comment 2 "Logic Power: 5V_DMX | Logic I/O: +3V3 | Isolated: VISO_1 / GND_ISO_1")
-    (comment 3 "120R 1206 0.25W Terminator | Inline SM712 TVS | >= 2.5mm Copper Keep-Out Under IC")
-  )
-  (lib_symbols
-    (symbol "DMX-Node-4:+3V3" (power) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
-      (property "Reference" "#PWR" (at 0 6.35 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Value" "+3V3" (at 0 3.56 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Datasheet" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (symbol "+3V3_0_1"
-        (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))
-        (polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none)))
-        (polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))
-      )
-      (symbol "+3V3_1_1"
-        (pin power_in line (at 0 0 90) (length 0)
-          (name "+3V3" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "DMX-Node-4:5V_DMX" (power) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
-      (property "Reference" "#PWR" (at 0 6.35 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Value" "5V_DMX" (at 0 3.56 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Datasheet" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (symbol "5V_DMX_0_1"
-        (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))
-        (polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none)))
-        (polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))
-      )
-      (symbol "5V_DMX_1_1"
-        (pin power_in line (at 0 0 90) (length 0)
-          (name "5V_DMX" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "DMX-Node-4:C" (pin_numbers (hide yes)) (pin_names (offset 0.254)) (exclude_from_sim no) (in_bom yes) (on_board yes)
-      (property "Reference" "C" (at 2.03 0.51 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Value" "C" (at 2.03 -1.27 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Datasheet" "~" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (symbol "C_0_1"
-        (polyline (pts (xy -2.032 -0.762) (xy 2.032 -0.762)) (stroke (width 0.508) (type default)) (fill (type none)))
-        (polyline (pts (xy -2.032 0.762) (xy 2.032 0.762)) (stroke (width 0.508) (type default)) (fill (type none)))
-      )
-      (symbol "C_1_1"
-        (pin passive line (at 0 3.81 270) (length 3.05)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at 0 -3.81 90) (length 3.05)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "2" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "DMX-Node-4:CA-IS3092VW" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
-      (property "Reference" "U" (at 0 12.7 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Value" "CA-IS3092VW" (at 0 -12.7 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Datasheet" "https://www.chipanalog.com/pdf/CA-IS3092W.pdf" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (symbol "CA-IS3092VW_0_1"
-        (rectangle (start -10.16 -11.43) (end 10.16 11.43) (stroke (width 0.254) (type default)) (fill (type background)))
-        (polyline (pts (xy 0 -11.43) (xy 0 11.43)) (stroke (width 0.254) (type dash)) (fill (type none)))
-      )
-      (symbol "CA-IS3092VW_1_1"
-        (pin power_in line (at -12.7 8.89 0) (length 2.54)
-          (name "VCC" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-        (pin power_in line (at -12.7 6.35 0) (length 2.54)
-          (name "GNDA" (effects (font (size 1.27 1.27))))
-          (number "2" (effects (font (size 1.27 1.27))))
-        )
-        (pin output line (at -12.7 3.81 0) (length 2.54)
-          (name "RO" (effects (font (size 1.27 1.27))))
-          (number "3" (effects (font (size 1.27 1.27))))
-        )
-        (pin input line (at -12.7 1.27 0) (length 2.54)
-          (name "~{RE}" (effects (font (size 1.27 1.27))))
-          (number "4" (effects (font (size 1.27 1.27))))
-        )
-        (pin input line (at -12.7 -1.27 0) (length 2.54)
-          (name "DE" (effects (font (size 1.27 1.27))))
-          (number "5" (effects (font (size 1.27 1.27))))
-        )
-        (pin input line (at -12.7 -3.81 0) (length 2.54)
-          (name "DI" (effects (font (size 1.27 1.27))))
-          (number "6" (effects (font (size 1.27 1.27))))
-        )
-        (pin power_in line (at -12.7 -6.35 0) (length 2.54)
-          (name "VCCL" (effects (font (size 1.27 1.27))))
-          (number "7" (effects (font (size 1.27 1.27))))
-        )
-        (pin power_in line (at -12.7 -8.89 0) (length 2.54)
-          (name "GNDA" (effects (font (size 1.27 1.27))))
-          (number "8" (effects (font (size 1.27 1.27))))
-        )
-        (pin power_out line (at 12.7 8.89 180) (length 2.54)
-          (name "VISO" (effects (font (size 1.27 1.27))))
-          (number "16" (effects (font (size 1.27 1.27))))
-        )
-        (pin power_out line (at 12.7 6.35 180) (length 2.54)
-          (name "GNDB" (effects (font (size 1.27 1.27))))
-          (number "15" (effects (font (size 1.27 1.27))))
-        )
-        (pin no_connect line (at 12.7 3.81 180) (length 2.54)
-          (name "NC" (effects (font (size 1.27 1.27))))
-          (number "14" (effects (font (size 1.27 1.27))))
-        )
-        (pin bidirectional line (at 12.7 1.27 180) (length 2.54)
-          (name "B" (effects (font (size 1.27 1.27))))
-          (number "13" (effects (font (size 1.27 1.27))))
-        )
-        (pin bidirectional line (at 12.7 -1.27 180) (length 2.54)
-          (name "A" (effects (font (size 1.27 1.27))))
-          (number "12" (effects (font (size 1.27 1.27))))
-        )
-        (pin no_connect line (at 12.7 -3.81 180) (length 2.54)
-          (name "NC" (effects (font (size 1.27 1.27))))
-          (number "11" (effects (font (size 1.27 1.27))))
-        )
-        (pin input line (at 12.7 -6.35 180) (length 2.54)
-          (name "SEL" (effects (font (size 1.27 1.27))))
-          (number "10" (effects (font (size 1.27 1.27))))
-        )
-        (pin power_in line (at 12.7 -8.89 180) (length 2.54)
-          (name "GNDB" (effects (font (size 1.27 1.27))))
-          (number "9" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "DMX-Node-4:GND" (power) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
-      (property "Reference" "#PWR" (at 0 -6.35 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Value" "GND" (at 0 -3.81 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Datasheet" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (symbol "GND_0_1"
-        (polyline (pts (xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27))
-          (stroke (width 0) (type default)) (fill (type none))
-        )
-      )
-      (symbol "GND_1_1"
-        (pin power_in line (at 0 0 90) (length 0)
-          (name "GND" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "DMX-Node-4:GND_ISO_1" (power) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
-      (property "Reference" "#PWR" (at 0 -6.35 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Value" "GND_ISO_1" (at 0 -3.81 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Datasheet" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (symbol "GND_ISO_1_0_1"
-        (polyline (pts (xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27))
-          (stroke (width 0) (type default)) (fill (type none))
-        )
-      )
-      (symbol "GND_ISO_1_1_1"
-        (pin power_in line (at 0 0 90) (length 0)
-          (name "GND_ISO_1" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "DMX-Node-4:R" (pin_numbers (hide yes)) (pin_names (offset 0)) (exclude_from_sim no) (in_bom yes) (on_board yes)
-      (property "Reference" "R" (at 2.03 0.51 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Value" "R" (at 2.03 -1.27 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Datasheet" "~" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (symbol "R_0_1"
-        (rectangle (start -1.016 -2.54) (end 1.016 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
-      )
-      (symbol "R_1_1"
-        (pin passive line (at 0 3.81 270) (length 1.27)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at 0 -3.81 90) (length 1.27)
-          (name "~" (effects (font (size 1.27 1.27))))
-          (number "2" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "DMX-Node-4:SM712" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
-      (property "Reference" "D" (at 0 6.35 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Value" "SM712" (at 0 4.45 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Datasheet" "https://www.littelfuse.com/assetdocs/sm712-datasheet" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (symbol "SM712_0_1"
-        (rectangle (start -3.81 -3.81) (end 3.81 3.81) (stroke (width 0.254) (type default)) (fill (type background)))
-      )
-      (symbol "SM712_1_1"
-        (pin passive line (at -6.35 2.54 0) (length 2.54)
-          (name "A" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -6.35 -2.54 0) (length 2.54)
-          (name "B" (effects (font (size 1.27 1.27))))
-          (number "2" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at 0 -6.35 90) (length 2.54)
-          (name "GND" (effects (font (size 1.27 1.27))))
-          (number "3" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "DMX-Node-4:SolderJumper_2_Bridged" (pin_numbers (hide yes)) (pin_names (offset 1.016) (hide yes)) (exclude_from_sim no) (in_bom no) (on_board yes)
-      (property "Reference" "JP" (at 2.03 0.51 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Value" "TERM_EN" (at 2.03 -1.27 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Datasheet" "~" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (symbol "SolderJumper_2_Bridged_0_1"
-        (rectangle (start -0.762 -1.27) (end 0.762 1.27) (stroke (width 0.254) (type default)) (fill (type outline)))
-      )
-      (symbol "SolderJumper_2_Bridged_1_1"
-        (pin passive line (at 0 3.81 270) (length 2.54)
-          (name "A" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at 0 -3.81 90) (length 2.54)
-          (name "B" (effects (font (size 1.27 1.27))))
-          (number "2" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "DMX-Node-4:VISO_1" (power) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes)
-      (property "Reference" "#PWR" (at 0 6.35 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Value" "VISO_1" (at 0 3.56 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Datasheet" "" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (symbol "VISO_1_0_1"
-        (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))
-        (polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none)))
-        (polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))
-      )
-      (symbol "VISO_1_1_1"
-        (pin power_in line (at 0 0 90) (length 0)
-          (name "VISO_1" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-    (symbol "DMX-Node-4:XLR3_Female_PCB" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
-      (property "Reference" "J" (at 0 6.35 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Value" "XLR3_NC3FAH" (at 0 -6.35 0)
-        (effects (font (size 1.27 1.27)))
-      )
-      (property "Footprint" "Connector_Audio:Jack_XLR_Neutrik_NC3FAH_Horizontal" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (property "Datasheet" "https://www.neutrik.com/en/product/nc3fah" (at 0 0 0)
-        (effects (font (size 1.27 1.27)) (hide yes))
-      )
-      (symbol "XLR3_Female_PCB_0_1"
-        (rectangle (start -3.81 -5.08) (end 5.08 5.08) (stroke (width 0.254) (type default)) (fill (type background)))
-      )
-      (symbol "XLR3_Female_PCB_1_1"
-        (pin passive line (at -6.35 2.54 0) (length 2.54)
-          (name "D+" (effects (font (size 1.27 1.27))))
-          (number "3" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -6.35 0 0) (length 2.54)
-          (name "D-" (effects (font (size 1.27 1.27))))
-          (number "2" (effects (font (size 1.27 1.27))))
-        )
-        (pin passive line (at -6.35 -2.54 0) (length 2.54)
-          (name "GND" (effects (font (size 1.27 1.27))))
-          (number "1" (effects (font (size 1.27 1.27))))
-        )
-      )
-    )
-  )
-  (rectangle (start 15.24 20.32) (end 281.94 177.8)
-    (stroke (width 0.254) (type dash)) (fill (type none)) (uuid "8b577be8-c790-4fc9-a0df-1757cc352759")
-  )
-  (text "UNIVERSE 1 — ISOLATED 5V DMX512 / RDM DRIVER (CA-IS3092VW + SM712 + 3-PIN XLR)" (exclude_from_sim no) (at 17.78 25.4 0)
-    (effects (font (size 1.8 1.8) bold) (justify left))
-    (uuid "9db7afbf-f0d0-4fd9-ad7f-c6a5324d0922")
-  )
-  (polyline (pts (xy 124.46 30.48) (xy 124.46 172.72))
-    (stroke (width 0.35) (type dash)) (uuid "22cfff54-0d3c-44e0-bfd2-4982db54af1b")
-  )
-  (text "LOGIC SIDE (5V_DMX PWR, +3V3 VCCL, GND)" (exclude_from_sim no) (at 38.1 33.02 0)
-    (effects (font (size 1.4 1.4) bold) (justify left))
-    (uuid "b954a53b-054f-4cce-b6db-31b502551efe")
-  )
-  (text "ISOLATED BUS SIDE (5V/130mA VISO_1, GND_ISO_1)" (exclude_from_sim no) (at 152.4 33.02 0)
-    (effects (font (size 1.4 1.4) bold) (justify left))
-    (uuid "fbf46cc1-475a-4701-8389-28fcf1fe6b28")
-  )
-  (text ">= 2.5mm GALVANIC ISOLATION BARRIER (NO COPPER CROSSING)" (exclude_from_sim no) (at 78.74 170.18 0)
-    (effects (font (size 1.4 1.4) bold) (justify left))
-    (uuid "636a0e65-3e08-46f5-bd0d-b151233cc971")
-  )
-  (symbol (lib_id "DMX-Node-4:CA-IS3092VW") (at 124.46 104.14 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "84cd948a-1f82-457c-b340-31390e4dd0d7")
-    (property "Reference" "U2" (at 124.46 91.44 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "CA-IS3092VW" (at 124.46 116.84 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm" (at 124.46 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 124.46 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C7422574" (at 124.46 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Extended" (at 124.46 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "6d40e338-62e1-45b7-bac4-9f46eebe8ad5"))
-    (pin "2" (uuid "7219b399-52cf-4fe9-9999-7ad5f768f971"))
-    (pin "3" (uuid "bff2744e-21f0-4bcc-a0e8-338fae909c8d"))
-    (pin "4" (uuid "91647e2c-71fa-4301-b5dc-6d84a36cc0d6"))
-    (pin "5" (uuid "024b93ab-3d9e-48b5-9fcb-79efded4811f"))
-    (pin "6" (uuid "8e1c2110-4cfa-47c9-81ff-3e2861a31c1a"))
-    (pin "7" (uuid "203708e1-319c-4a81-8573-2ea08aab187b"))
-    (pin "8" (uuid "ef2f52c1-505a-4342-98dc-78c680a24a4e"))
-    (pin "9" (uuid "2b7a980c-dd85-4f3b-9d68-6bd0a6920e3a"))
-    (pin "10" (uuid "d0454c46-3dca-4d83-b6e1-23ea3cf3d678"))
-    (pin "11" (uuid "31f9f5b5-3595-42d2-a0b7-d447914ff7a8"))
-    (pin "12" (uuid "38cea1bf-58a7-4a47-a905-f8f7662be785"))
-    (pin "13" (uuid "c291efae-f263-4ef4-870c-54ed79793019"))
-    (pin "14" (uuid "b0fec8bf-1532-4744-9c70-7e4ebfab2c9e"))
-    (pin "15" (uuid "db4fc1af-08e1-490f-9525-806a46489dae"))
-    (pin "16" (uuid "d6177495-987f-4940-94f9-d51e1be254a7"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "U2") (unit 1))))
-  )
-  (wire (pts (xy 111.76 95.25) (xy 101.6 95.25))
-    (stroke (width 0) (type default)) (uuid "7c93c67d-7896-4764-8c27-63eec0ddd232")
-  )
-  (wire (pts (xy 101.6 95.25) (xy 101.6 78.74))
-    (stroke (width 0) (type default)) (uuid "5576d701-1f51-4f68-974d-95ff7b05ca13")
-  )
-  (wire (pts (xy 101.6 78.74) (xy 66.04 78.74))
-    (stroke (width 0) (type default)) (uuid "ac66b2e7-68fc-41d4-adaa-47d3eb1cffaa")
-  )
-  (symbol (lib_id "DMX-Node-4:5V_DMX") (at 66.04 73.66 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9493a130-9ec4-4085-905e-c7a1abfb2cbf")
-    (property "Reference" "#PWR022" (at 66.04 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Value" "5V_DMX" (at 66.04 70.1 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 66.04 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "" (at 66.04 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "fd955512-8f7a-41ed-ab01-0158a3b607a0"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "#PWR022") (unit 1))))
-  )
-  (wire (pts (xy 66.04 78.74) (xy 66.04 73.66))
-    (stroke (width 0) (type default)) (uuid "912f05f1-9dba-4aca-9513-20e26e8efb4e")
-  )
-  (symbol (lib_id "DMX-Node-4:C") (at 76.2 88.9 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "470c0b40-2294-468c-b1e1-10750ba6d5bc")
-    (property "Reference" "C4" (at 78.74 87.63 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "10uF" (at 78.74 90.17 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 76.2 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 76.2 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C15850" (at 76.2 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Basic" (at 76.2 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "b344480f-4c17-4c3e-bcbe-e412ab69e638"))
-    (pin "2" (uuid "d381a7d7-8513-4099-9036-669cf62e047b"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "C4") (unit 1))))
-  )
-  (wire (pts (xy 76.2 78.74) (xy 76.2 85.09))
-    (stroke (width 0) (type default)) (uuid "2486d79e-9d42-4e08-8cd2-436f89b37793")
-  )
-  (junction (at 76.2 78.74) (diameter 0) (color 0 0 0 0) (uuid "deab371a-94b5-4ac7-bb4b-2b67168a33d0"))
-  (wire (pts (xy 76.2 92.71) (xy 76.2 97.79))
-    (stroke (width 0) (type default)) (uuid "bd3e056d-24e6-49ea-b642-12748e554078")
-  )
-  (symbol (lib_id "DMX-Node-4:C") (at 88.9 88.9 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9d6ab6d6-4d46-47a6-abcd-80c0f16739fc")
-    (property "Reference" "C5" (at 91.44 87.63 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "100nF" (at 91.44 90.17 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 88.9 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 88.9 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C14663" (at 88.9 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Basic" (at 88.9 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "c354c4ba-f897-4f0c-8895-2f5402f9d00d"))
-    (pin "2" (uuid "c07dc855-8d67-4993-8543-0785627aaea7"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "C5") (unit 1))))
-  )
-  (wire (pts (xy 88.9 78.74) (xy 88.9 85.09))
-    (stroke (width 0) (type default)) (uuid "ffdb92fe-c5ea-41a9-8723-ca7eae961d2d")
-  )
-  (junction (at 88.9 78.74) (diameter 0) (color 0 0 0 0) (uuid "221a674c-d4b4-4182-9edd-e8ecfb36f8c4"))
-  (wire (pts (xy 88.9 92.71) (xy 88.9 97.79))
-    (stroke (width 0) (type default)) (uuid "2bd2abc4-6cc1-4c35-a97a-8cfcd598f48b")
-  )
-  (wire (pts (xy 111.76 97.79) (xy 76.2 97.79))
-    (stroke (width 0) (type default)) (uuid "ba87ae93-e4c8-4b87-8ca0-c55e998d9112")
-  )
-  (junction (at 88.9 97.79) (diameter 0) (color 0 0 0 0) (uuid "2ae64f87-d494-4ed5-8fdd-0c7d43d108a4"))
-  (wire (pts (xy 76.2 97.79) (xy 76.2 99.06))
-    (stroke (width 0) (type default)) (uuid "2574cec6-890a-4c1e-adef-c5c0c629d84c")
-  )
-  (symbol (lib_id "DMX-Node-4:GND") (at 76.2 99.06 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1cf88ce3-1811-438b-832c-716541e3fda2")
-    (property "Reference" "#PWR023" (at 76.2 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Value" "GND" (at 76.2 102.87 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 76.2 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "" (at 76.2 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "4bc22bca-8d26-411a-904d-1f2f38fc01a2"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "#PWR023") (unit 1))))
-  )
-  (wire (pts (xy 111.76 100.33) (xy 35.56 100.33))
-    (stroke (width 0) (type default)) (uuid "87af597f-186d-46e4-bd63-29a2f8e0da79")
-  )
-  (hierarchical_label "RX" (shape output) (at 35.56 100.33 180) (fields_autoplaced yes)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid "1d18a2c8-bf3e-45d4-8dac-5d3050ac5b7e")
-  )
-  (symbol (lib_id "DMX-Node-4:R") (at 53.34 88.9 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1ba754ba-7e69-4018-994b-7a16018f7ebd")
-    (property "Reference" "R8" (at 55.88 87.63 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "10k" (at 55.88 90.17 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 53.34 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 53.34 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C25804" (at 53.34 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Basic" (at 53.34 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "576391f7-dd22-417f-89b8-9de795e4bac0"))
-    (pin "2" (uuid "642d7aaa-9d03-413c-a71f-e46d627b6895"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "R8") (unit 1))))
-  )
-  (wire (pts (xy 53.34 100.33) (xy 53.34 92.71))
-    (stroke (width 0) (type default)) (uuid "c7b1c4f1-3dea-4a94-9567-7b83796c0579")
-  )
-  (junction (at 53.34 100.33) (diameter 0) (color 0 0 0 0) (uuid "43ccb7c2-cb66-479a-89f9-5822665ca38d"))
-  (wire (pts (xy 53.34 85.09) (xy 53.34 78.74))
-    (stroke (width 0) (type default)) (uuid "abc22ca1-87e7-4e5a-9c82-c0b9b953fd23")
-  )
-  (symbol (lib_id "DMX-Node-4:+3V3") (at 53.34 78.74 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ab172725-4710-451c-ac2b-92e5ff9b264a")
-    (property "Reference" "#PWR024" (at 53.34 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Value" "+3V3" (at 53.34 75.18 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 53.34 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "" (at 53.34 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "dfb407b0-9351-42c0-89c2-1ce29720959a"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "#PWR024") (unit 1))))
-  )
-  (wire (pts (xy 111.76 102.87) (xy 99.06 102.87))
-    (stroke (width 0) (type default)) (uuid "4677a3c4-6268-4d91-bf40-4039c19d4030")
-  )
-  (wire (pts (xy 99.06 102.87) (xy 99.06 105.41))
-    (stroke (width 0) (type default)) (uuid "d5caa412-4008-44a9-b387-ddb680d0cb24")
-  )
-  (wire (pts (xy 111.76 105.41) (xy 35.56 105.41))
-    (stroke (width 0) (type default)) (uuid "e674df68-f539-4e2f-b03a-2c4cea0f74a9")
-  )
-  (junction (at 99.06 105.41) (diameter 0) (color 0 0 0 0) (uuid "bdab25eb-fe08-427d-b44a-dfd612f94ce4"))
-  (hierarchical_label "DE" (shape input) (at 35.56 105.41 180) (fields_autoplaced yes)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid "46a21c75-92d3-42de-80d3-021f5e6878f7")
-  )
-  (symbol (lib_id "DMX-Node-4:R") (at 76.2 119.38 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "31a220b8-f83a-4a8c-bb18-f5f870efe602")
-    (property "Reference" "R9" (at 78.74 118.11 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "10k" (at 78.74 120.65 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 76.2 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 76.2 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C25804" (at 76.2 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Basic" (at 76.2 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "25af947a-6fe7-4b49-83b8-fece52ad6350"))
-    (pin "2" (uuid "a6aa2111-558b-4e63-ab6f-125192fb8c2c"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "R9") (unit 1))))
-  )
-  (wire (pts (xy 76.2 105.41) (xy 76.2 115.57))
-    (stroke (width 0) (type default)) (uuid "ba47c3fe-937c-48ea-8d4d-e03be119a6fa")
-  )
-  (junction (at 76.2 105.41) (diameter 0) (color 0 0 0 0) (uuid "8abb2480-f1b6-4d10-aaa2-aab5d2859f3c"))
-  (wire (pts (xy 76.2 123.19) (xy 76.2 129.54))
-    (stroke (width 0) (type default)) (uuid "17ad9e74-56aa-4983-8826-b861c6b1b47e")
-  )
-  (symbol (lib_id "DMX-Node-4:GND") (at 76.2 129.54 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5e9819b7-7b92-42a9-8efe-476cb542e88e")
-    (property "Reference" "#PWR025" (at 76.2 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Value" "GND" (at 76.2 133.35 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 76.2 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "" (at 76.2 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "6c899d85-9e7b-410c-a968-c2f882bdc50c"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "#PWR025") (unit 1))))
-  )
-  (wire (pts (xy 111.76 107.95) (xy 35.56 107.95))
-    (stroke (width 0) (type default)) (uuid "3d0be6f1-efbd-4da1-afbd-9baba5908be2")
-  )
-  (hierarchical_label "TX" (shape input) (at 35.56 107.95 180) (fields_autoplaced yes)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid "08f06c3a-a755-4dd7-af58-a35502cfa02c")
-  )
-  (wire (pts (xy 111.76 110.49) (xy 88.9 110.49))
-    (stroke (width 0) (type default)) (uuid "b17a3b79-4850-441a-9150-fca878ac52fd")
-  )
-  (symbol (lib_id "DMX-Node-4:+3V3") (at 88.9 110.49 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8fe5fb45-5f25-47ca-9af3-7d4eada656e9")
-    (property "Reference" "#PWR026" (at 88.9 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Value" "+3V3" (at 88.9 106.93 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 88.9 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "" (at 88.9 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "0aee2414-e7e2-4dfb-b363-3a76c495be69"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "#PWR026") (unit 1))))
-  )
-  (symbol (lib_id "DMX-Node-4:C") (at 96.52 119.38 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0bc66eda-60a4-4887-8042-46bf98715660")
-    (property "Reference" "C6" (at 99.06 118.11 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "100nF" (at 99.06 120.65 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 96.52 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 96.52 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C14663" (at 96.52 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Basic" (at 96.52 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "cffef814-ddef-4bce-808d-3b6e80656ab6"))
-    (pin "2" (uuid "d90f651e-f865-44e0-9eaa-dd98f922c7f2"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "C6") (unit 1))))
-  )
-  (wire (pts (xy 96.52 110.49) (xy 96.52 115.57))
-    (stroke (width 0) (type default)) (uuid "22a5fb79-3c10-46d0-918b-876b579dddb0")
-  )
-  (junction (at 96.52 110.49) (diameter 0) (color 0 0 0 0) (uuid "a9c0677d-bfcd-46db-8e0a-727a50942f8c"))
-  (wire (pts (xy 96.52 123.19) (xy 96.52 129.54))
-    (stroke (width 0) (type default)) (uuid "ef1d154b-28d2-4495-829a-906fd8b5c712")
-  )
-  (symbol (lib_id "DMX-Node-4:GND") (at 96.52 129.54 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8d53ed41-caad-4445-9b75-454228d54b30")
-    (property "Reference" "#PWR027" (at 96.52 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Value" "GND" (at 96.52 133.35 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 96.52 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "" (at 96.52 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "cee7d72b-f796-464a-b3a6-46c4bccf49cc"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "#PWR027") (unit 1))))
-  )
-  (wire (pts (xy 111.76 113.03) (xy 106.68 113.03))
-    (stroke (width 0) (type default)) (uuid "c14c979d-9c0d-4038-80a8-aaa9e0bdd4de")
-  )
-  (wire (pts (xy 106.68 113.03) (xy 106.68 129.54))
-    (stroke (width 0) (type default)) (uuid "ce5f994b-4826-4dcf-a8a1-c801d2b6b26a")
-  )
-  (symbol (lib_id "DMX-Node-4:GND") (at 106.68 129.54 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bc3c6643-cc78-48aa-99b1-5cd8fb367361")
-    (property "Reference" "#PWR028" (at 106.68 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Value" "GND" (at 106.68 133.35 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 106.68 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "" (at 106.68 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "90b51fd6-5dca-4914-8611-65af28dbbb04"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "#PWR028") (unit 1))))
-  )
-  (wire (pts (xy 137.16 95.25) (xy 147.32 95.25))
-    (stroke (width 0) (type default)) (uuid "3ece2a87-4d5c-444f-89f9-a63736f19c0b")
-  )
-  (wire (pts (xy 147.32 95.25) (xy 147.32 78.74))
-    (stroke (width 0) (type default)) (uuid "5eb509bf-a632-489b-9a8b-dcebbeca43e0")
-  )
-  (wire (pts (xy 147.32 78.74) (xy 182.88 78.74))
-    (stroke (width 0) (type default)) (uuid "d34aa75f-af55-4879-aa7f-71d07720482e")
-  )
-  (symbol (lib_id "DMX-Node-4:VISO_1") (at 147.32 73.66 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e29cee8a-73d9-4605-906c-1264894c2cf7")
-    (property "Reference" "#PWR029" (at 147.32 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Value" "VISO_1" (at 147.32 70.1 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 147.32 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "" (at 147.32 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "ef61038e-94bb-4b6e-a0bb-2d684e1f81cf"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "#PWR029") (unit 1))))
-  )
-  (wire (pts (xy 147.32 78.74) (xy 147.32 73.66))
-    (stroke (width 0) (type default)) (uuid "a8ed8f55-8798-46ec-b938-d2bb60fdf1b8")
-  )
-  (junction (at 147.32 78.74) (diameter 0) (color 0 0 0 0) (uuid "d3ce48c6-8a85-4c66-bd7d-1141f1125fe6"))
-  (wire (pts (xy 137.16 97.79) (xy 170.18 97.79))
-    (stroke (width 0) (type default)) (uuid "7b22f224-682a-4814-91e5-cb1d4e8a0d2b")
-  )
-  (symbol (lib_id "DMX-Node-4:GND_ISO_1") (at 170.18 99.06 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9c7f5975-5ba3-4612-93ac-8350d825a6c3")
-    (property "Reference" "#PWR030" (at 170.18 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Value" "GND_ISO_1" (at 170.18 102.87 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 170.18 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "" (at 170.18 99.06 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "55b57c53-afc7-4e1b-b24f-19f7544746a3"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "#PWR030") (unit 1))))
-  )
-  (wire (pts (xy 170.18 97.79) (xy 170.18 99.06))
-    (stroke (width 0) (type default)) (uuid "8c86dbf8-79b5-4ba3-9341-b80b7c4cfd03")
-  )
-  (symbol (lib_id "DMX-Node-4:C") (at 157.48 88.9 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "92674f2a-605e-4ae9-a3cb-52d749071ea7")
-    (property "Reference" "C7" (at 160.02 87.63 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "100nF" (at 160.02 90.17 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 157.48 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 157.48 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C14663" (at 157.48 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Basic" (at 157.48 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "2d0c007a-ab42-4ead-9831-3b757f979066"))
-    (pin "2" (uuid "d9f23021-500c-4fa2-a90c-6ea944439e97"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "C7") (unit 1))))
-  )
-  (wire (pts (xy 157.48 78.74) (xy 157.48 85.09))
-    (stroke (width 0) (type default)) (uuid "93e666bb-79a2-45b0-b90c-4a799f867eec")
-  )
-  (junction (at 157.48 78.74) (diameter 0) (color 0 0 0 0) (uuid "84deebe3-5850-4291-b64c-1507bfdef7d4"))
-  (wire (pts (xy 157.48 92.71) (xy 157.48 97.79))
-    (stroke (width 0) (type default)) (uuid "6e568180-0790-4197-969c-ab798ee6fb1e")
-  )
-  (junction (at 157.48 97.79) (diameter 0) (color 0 0 0 0) (uuid "66185a14-0e61-439f-871e-e680e8f2538b"))
-  (symbol (lib_id "DMX-Node-4:C") (at 170.18 88.9 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0e414012-9139-43a4-86ff-3aa446fe994e")
-    (property "Reference" "C8" (at 172.72 87.63 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "10uF" (at 172.72 90.17 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 170.18 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 170.18 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C15850" (at 170.18 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Basic" (at 170.18 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "2dfaeca5-b490-4f7d-9cd5-ea1a5e89614e"))
-    (pin "2" (uuid "88f3e533-b883-4b26-aee3-babd1a82164f"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "C8") (unit 1))))
-  )
-  (wire (pts (xy 170.18 78.74) (xy 170.18 85.09))
-    (stroke (width 0) (type default)) (uuid "cbe8cdd9-46fa-4316-8d03-f1ecf3da1b07")
-  )
-  (junction (at 170.18 78.74) (diameter 0) (color 0 0 0 0) (uuid "cf2922fb-d029-4991-8a99-8106cb1dd1fa"))
-  (wire (pts (xy 170.18 92.71) (xy 170.18 97.79))
-    (stroke (width 0) (type default)) (uuid "794d4834-5e0e-4cef-8304-94705f6a7aec")
-  )
-  (junction (at 170.18 97.79) (diameter 0) (color 0 0 0 0) (uuid "d36bf2cc-0c8c-4c76-b6b4-e736ebd5ed08"))
-  (no_connect (at 137.16 100.33) (uuid "39328396-4777-4d56-9378-a0b9625cfa37"))
-  (no_connect (at 137.16 107.95) (uuid "17e13a48-4301-4ef6-9b29-a47182905ec0"))
-  (wire (pts (xy 137.16 110.49) (xy 152.4 110.49))
-    (stroke (width 0) (type default)) (uuid "060c0106-277d-4165-88bd-9454e33d057a")
-  )
-  (wire (pts (xy 152.4 110.49) (xy 152.4 116.84))
-    (stroke (width 0) (type default)) (uuid "77169c9d-a773-4415-8a00-4d7d26700a74")
-  )
-  (symbol (lib_id "DMX-Node-4:VISO_1") (at 152.4 116.84 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c5f771b7-0ce2-45d4-8194-bf46b5ecba5c")
-    (property "Reference" "#PWR031" (at 152.4 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Value" "VISO_1" (at 152.4 113.28 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 152.4 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "" (at 152.4 116.84 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "532eba6a-fb60-421d-8c5e-65410831f720"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "#PWR031") (unit 1))))
-  )
-  (wire (pts (xy 137.16 113.03) (xy 144.78 113.03))
-    (stroke (width 0) (type default)) (uuid "6a5cc357-1ca5-4ffc-8a23-afc6b9c6ef81")
-  )
-  (wire (pts (xy 144.78 113.03) (xy 144.78 129.54))
-    (stroke (width 0) (type default)) (uuid "e58c3911-f61a-4a76-a7b6-85cbe0a104bb")
-  )
-  (wire (pts (xy 144.78 129.54) (xy 259.08 129.54))
-    (stroke (width 0) (type default)) (uuid "cb3947bc-c99f-423b-85f9-19497283662d")
-  )
-  (symbol (lib_id "DMX-Node-4:GND_ISO_1") (at 144.78 129.54 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f3ebf4de-f622-4792-b46d-7b107876375c")
-    (property "Reference" "#PWR032" (at 144.78 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Value" "GND_ISO_1" (at 144.78 133.35 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 144.78 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "" (at 144.78 129.54 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "ebe81da0-31a3-4035-9373-50b64bcc6c33"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "#PWR032") (unit 1))))
-  )
-  (junction (at 144.78 129.54) (diameter 0) (color 0 0 0 0) (uuid "66543428-2211-4fed-b3a0-6bd21ade57cd"))
-  (wire (pts (xy 137.16 105.41) (xy 154.94 105.41))
-    (stroke (width 0) (type default)) (uuid "a1d81296-9815-41b6-9c3e-81bf925243e6")
-  )
-  (wire (pts (xy 154.94 105.41) (xy 154.94 101.6))
-    (stroke (width 0) (type default)) (uuid "a9e1bb1e-97e8-4a2f-b730-4ebfe2d25515")
-  )
-  (wire (pts (xy 154.94 101.6) (xy 262.89 101.6))
-    (stroke (width 0) (type default)) (uuid "50141d91-1748-4cae-ae49-b6d55d458e57")
-  )
-  (label "DMX1_A" (at 167.64 101.6 0) (fields_autoplaced yes)
-    (effects (font (size 1.27 1.27)) (justify left bottom))
-    (uuid "36c3a80c-0199-438e-9157-77646c929869")
-  )
-  (wire (pts (xy 137.16 102.87) (xy 149.86 102.87))
-    (stroke (width 0) (type default)) (uuid "1746f322-74c2-4e7e-8a26-4f344024a832")
-  )
-  (wire (pts (xy 149.86 102.87) (xy 149.86 106.68))
-    (stroke (width 0) (type default)) (uuid "838f9f0a-13e3-414e-a8fd-1dc4c18dc512")
-  )
-  (wire (pts (xy 149.86 106.68) (xy 256.54 106.68))
-    (stroke (width 0) (type default)) (uuid "98b08b1d-4fe5-435f-9484-ec3880815a20")
-  )
-  (label "DMX1_B" (at 167.64 106.68 0) (fields_autoplaced yes)
-    (effects (font (size 1.27 1.27)) (justify left bottom))
-    (uuid "2c3b2962-47d6-4b38-a2a6-c208101fab48")
-  )
-  (symbol (lib_id "DMX-Node-4:R") (at 182.88 90.17 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "776608af-d4f1-49c1-a66e-4c26b1e08dc0")
-    (property "Reference" "R10" (at 185.42 88.9 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "680" (at 185.42 91.44 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 182.88 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 182.88 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C23177" (at 182.88 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Basic" (at 182.88 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "6420a31f-5446-467f-86aa-1c9cf180ca05"))
-    (pin "2" (uuid "6865d57e-f7f6-49e2-ad78-c64e84a6541a"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "R10") (unit 1))))
-  )
-  (wire (pts (xy 182.88 78.74) (xy 182.88 86.36))
-    (stroke (width 0) (type default)) (uuid "e2db2c1c-1a66-4cfa-9964-e72778d377d0")
-  )
-  (wire (pts (xy 182.88 93.98) (xy 182.88 101.6))
-    (stroke (width 0) (type default)) (uuid "6cd75068-7c5c-4f20-84f1-b942128d8386")
-  )
-  (junction (at 182.88 101.6) (diameter 0) (color 0 0 0 0) (uuid "d5d26f21-325d-46ee-8549-ebc8707086fd"))
-  (symbol (lib_id "DMX-Node-4:R") (at 182.88 118.11 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "98c3764a-86fa-4ea3-a25a-cf64ce04f098")
-    (property "Reference" "R11" (at 185.42 116.84 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "680" (at 185.42 119.38 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 182.88 118.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 182.88 118.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C23177" (at 182.88 118.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Basic" (at 182.88 118.11 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "9a7518c2-7947-4202-b986-208806c2105e"))
-    (pin "2" (uuid "e99f56f4-b0c4-4022-9fc4-4f0630099ac0"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "R11") (unit 1))))
-  )
-  (wire (pts (xy 182.88 106.68) (xy 182.88 114.3))
-    (stroke (width 0) (type default)) (uuid "076a4673-bee6-4d11-9931-3b2146cd1bb3")
-  )
-  (junction (at 182.88 106.68) (diameter 0) (color 0 0 0 0) (uuid "e531ca14-a31d-4814-a1bb-fb7b7fc76f9a"))
-  (wire (pts (xy 182.88 121.92) (xy 182.88 129.54))
-    (stroke (width 0) (type default)) (uuid "de2e7748-fc05-4840-a0e5-8202fa3e548b")
-  )
-  (junction (at 182.88 129.54) (diameter 0) (color 0 0 0 0) (uuid "cad4961b-1c5d-4b4c-8758-f30527271de4"))
-  (symbol (lib_id "DMX-Node-4:SolderJumper_2_Bridged") (at 203.2 90.17 90) (unit 1)
-    (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "d4a548fd-7fc5-4e5b-8d6f-cebcb63e2595")
-    (property "Reference" "JP1" (at 203.2 86.36 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "TERM_EN" (at 203.2 93.98 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm" (at 203.2 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 203.2 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "N/A" (at 203.2 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "PCB Jumper ($0)" (at 203.2 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "fe712974-8d0f-4bd8-8426-401d192ad75d"))
-    (pin "2" (uuid "c3eaeb60-7e52-4685-8ba6-12ab9aa4fb3e"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "JP1") (unit 1))))
-  )
-  (symbol (lib_id "DMX-Node-4:R") (at 218.44 90.17 90) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "80e71b74-8b42-42df-b753-99379051a63b")
-    (property "Reference" "R12" (at 218.44 86.36 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "120" (at 218.44 93.98 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_1206_3216Metric" (at 218.44 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 218.44 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C17901" (at 218.44 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Basic" (at 218.44 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "5b9f9812-1ad8-4339-9f6e-77c403ca64c0"))
-    (pin "2" (uuid "e2af996b-946b-4c85-b3b5-55c45a1cc3cc"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "R12") (unit 1))))
-  )
-  (wire (pts (xy 195.58 101.6) (xy 195.58 90.17))
-    (stroke (width 0) (type default)) (uuid "073ce344-d85e-44f8-9cb8-720e9b20cc26")
-  )
-  (wire (pts (xy 195.58 90.17) (xy 199.39 90.17))
-    (stroke (width 0) (type default)) (uuid "ffa585f1-fbb7-43f6-a142-bcdee23ab61e")
-  )
-  (junction (at 195.58 101.6) (diameter 0) (color 0 0 0 0) (uuid "7b89b014-7b8d-4b78-b5a1-aed0caba0995"))
-  (wire (pts (xy 207.01 90.17) (xy 214.63 90.17))
-    (stroke (width 0) (type default)) (uuid "c7847cb8-5434-42c5-9453-37d43ca4a8f0")
-  )
-  (wire (pts (xy 222.25 90.17) (xy 226.06 90.17))
-    (stroke (width 0) (type default)) (uuid "964212cc-caac-465f-850f-56ef79cd3751")
-  )
-  (wire (pts (xy 226.06 90.17) (xy 226.06 106.68))
-    (stroke (width 0) (type default)) (uuid "56090590-9914-4dbe-ad7b-4816a3a25107")
-  )
-  (junction (at 226.06 106.68) (diameter 0) (color 0 0 0 0) (uuid "2bdd51f0-dca4-46dc-943b-071d9be2eefb"))
-  (symbol (lib_id "DMX-Node-4:SM712") (at 241.3 104.14 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "95f3812f-40e0-48aa-9077-46302b946a5c")
-    (property "Reference" "D9" (at 241.3 97.79 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "SM712" (at 241.3 99.69 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 241.3 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 241.3 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "C2827658" (at 241.3 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "Extended" (at 241.3 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "c47f600d-ce32-4c49-bc10-8607dd9289fb"))
-    (pin "2" (uuid "2ee5ddc9-3011-4e9d-a497-0eabc611b303"))
-    (pin "3" (uuid "a85ee979-74f6-4b1d-b9df-436f2731fa7f"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "D9") (unit 1))))
-  )
-  (junction (at 234.95 101.6) (diameter 0) (color 0 0 0 0) (uuid "da047cfe-dd43-4428-9024-62d098359ede"))
-  (junction (at 234.95 106.68) (diameter 0) (color 0 0 0 0) (uuid "b82370e7-d92b-4738-b42d-d4882149d0ca"))
-  (wire (pts (xy 241.3 110.49) (xy 241.3 129.54))
-    (stroke (width 0) (type default)) (uuid "8faa6623-bea1-48e7-b3fb-04776ef31d75")
-  )
-  (junction (at 241.3 129.54) (diameter 0) (color 0 0 0 0) (uuid "d57040e3-6c2f-4442-be9c-8304e7d892f4"))
-  (symbol (lib_id "DMX-Node-4:XLR3_Female_PCB") (at 269.24 104.14 0) (unit 1)
-    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp yes) (uuid "b9009a4e-9e40-4bf7-a77b-bd1bf2195915")
-    (property "Reference" "J2" (at 269.24 96.52 0) (effects (font (size 1.27 1.27))))
-    (property "Value" "DMX_OUT_1" (at 269.24 111.76 0) (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Connector_Audio:Jack_XLR_Neutrik_NC3FAH_Horizontal" (at 269.24 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "Datasheet" "~" (at 269.24 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "LCSC" "DNP" (at 269.24 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (property "JLCPCB_Tier" "DNP (THT 3-pin XLR)" (at 269.24 104.14 0) (effects (font (size 1.27 1.27)) (hide yes)))
-    (pin "1" (uuid "5a60b4a0-d094-42f3-84cf-cb1c6fb80009"))
-    (pin "2" (uuid "a8d91a22-849f-407d-bf36-756d1edd18c9"))
-    (pin "3" (uuid "8ebbd89a-cfce-4b10-9367-b07b7edd14d2"))
-    (instances (project "DMX-Node-4" (path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051" (reference "J2") (unit 1))))
-  )
-  (wire (pts (xy 256.54 106.68) (xy 256.54 104.14))
-    (stroke (width 0) (type default)) (uuid "63a01b95-721c-4b80-91aa-a1be45048e39")
-  )
-  (wire (pts (xy 256.54 104.14) (xy 262.89 104.14))
-    (stroke (width 0) (type default)) (uuid "65268775-ddaf-4e61-bcc5-d74dc64f2fca")
-  )
-  (wire (pts (xy 262.89 106.68) (xy 259.08 106.68))
-    (stroke (width 0) (type default)) (uuid "6c4305ca-604d-46e0-9289-b8ff59b69a68")
-  )
-  (wire (pts (xy 259.08 106.68) (xy 259.08 129.54))
-    (stroke (width 0) (type default)) (uuid "eb3ad90d-0c44-4440-a67a-7a9ec89ae68d")
-  )
-
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d38d5a45-8a55-459c-986b-8ce67f60f051")
+	(paper "A4")
+	(title_block
+		(title "DMX-Node-4 Rev 1.2 — Universe 1 Isolated 3.3V DMX512 / RDM Driver")
+		(date "2026-12-17")
+		(rev "1.2")
+		(company "Another German Engineer / TaktLight")
+		(comment 1 "Page 2 of 5 | CA-IS3092VW (Pin 7=VCCL +3V3, Pin 15=GNDB, Pin 14=VISOIN=VISO 3.3V, Pin 10=SEL=GNDB)")
+		(comment 2 "Logic Power: 5V_DMX | Logic I/O: +3V3 | Isolated: VISO_1 / GND_ISO_1")
+		(comment 3 "120R 1206 0.25W Terminator | Inline SM712 TVS | >= 2.5mm Copper Keep-Out Under IC")
+	)
+	(lib_symbols
+		(symbol "DMX-Node-4:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.56 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "+3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMX-Node-4:5V_DMX"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "5V_DMX"
+				(at 0 3.56 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "5V_DMX_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "5V_DMX_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "5V_DMX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMX-Node-4:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 2.03 0.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at 2.03 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.05)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.05)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMX-Node-4:CA-IS3092VW"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CA-IS3092VW"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.chipanalog.com/pdf/CA-IS3092VW.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CA-IS3092VW_0_1"
+				(rectangle
+					(start -10.16 -11.43)
+					(end 10.16 11.43)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -11.43) (xy 0 11.43)
+					)
+					(stroke
+						(width 0.254)
+						(type dash)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CA-IS3092VW_1_1"
+				(pin power_in line
+					(at -12.7 8.89 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 6.35 0)
+					(length 2.54)
+					(name "GNDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -12.7 3.81 0)
+					(length 2.54)
+					(name "RO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 1.27 0)
+					(length 2.54)
+					(name "~{RE}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -1.27 0)
+					(length 2.54)
+					(name "DE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -3.81 0)
+					(length 2.54)
+					(name "DI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -6.35 0)
+					(length 2.54)
+					(name "VCCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -8.89 0)
+					(length 2.54)
+					(name "GNDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 -8.89 180)
+					(length 2.54)
+					(name "GNDB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 -6.35 180)
+					(length 2.54)
+					(name "SEL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 12.7 -3.81 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -1.27 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 1.27 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 3.81 180)
+					(length 2.54)
+					(name "VISOIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 12.7 6.35 180)
+					(length 2.54)
+					(name "GNDB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 12.7 8.89 180)
+					(length 2.54)
+					(name "VISO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMX-Node-4:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMX-Node-4:GND_ISO_1"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND_ISO_1"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_ISO_1_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_ISO_1_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "GND_ISO_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMX-Node-4:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.03 0.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 2.03 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMX-Node-4:SM712"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SM712"
+				(at 0 4.45 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.littelfuse.com/assetdocs/sm712-datasheet"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SM712_0_1"
+				(rectangle
+					(start -3.81 -3.81)
+					(end 3.81 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SM712_1_1"
+				(pin passive line
+					(at -6.35 2.54 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 -2.54 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -6.35 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMX-Node-4:SolderJumper_2_Bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 2.03 0.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TERM_EN"
+				(at 2.03 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_0_1"
+				(rectangle
+					(start -0.762 -1.27)
+					(end 0.762 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMX-Node-4:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.762)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.778)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMX-Node-4:VISO_1"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VISO_1"
+				(at 0 3.56 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VISO_1_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VISO_1_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "VISO_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMX-Node-4:XLR3_Female_PCB"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "XLR3_NC3FAH"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Connector_Audio:Jack_XLR_Neutrik_NC3FAH_Horizontal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.neutrik.com/en/product/nc3fah"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "XLR3_Female_PCB_0_1"
+				(rectangle
+					(start -3.81 -5.08)
+					(end 5.08 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "XLR3_Female_PCB_1_1"
+				(pin passive line
+					(at -6.35 -2.54 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 2.54 0)
+					(length 2.54)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 15.24 20.32)
+		(end 281.94 177.8)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8b577be8-c790-4fc9-a0df-1757cc352759")
+	)
+	(text ">= 2.5mm GALVANIC ISOLATION BARRIER (NO COPPER CROSSING)"
+		(exclude_from_sim no)
+		(at 78.74 170.18 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "636a0e65-3e08-46f5-bd0d-b151233cc971")
+	)
+	(text "UNIVERSE 1 — ISOLATED 3.3V DMX512 / RDM DRIVER (CA-IS3092VW + SM712 + 3-PIN XLR)"
+		(exclude_from_sim no)
+		(at 17.78 25.4 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "9db7afbf-f0d0-4fd9-ad7f-c6a5324d0922")
+	)
+	(text "LOGIC SIDE (5V_DMX PWR, +3V3 VCCL, GND)"
+		(exclude_from_sim no)
+		(at 38.1 33.02 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "b954a53b-054f-4cce-b6db-31b502551efe")
+	)
+	(text "ISOLATED BUS SIDE (3.3V VISO_1, GND_ISO_1)"
+		(exclude_from_sim no)
+		(at 152.4 33.02 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "fbf46cc1-475a-4701-8389-28fcf1fe6b28")
+	)
+	(junction
+		(at 88.9 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "221a674c-d4b4-4182-9edd-e8ecfb36f8c4")
+	)
+	(junction
+		(at 88.9 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ae64f87-d494-4ed5-8fdd-0c7d43d108a4")
+	)
+	(junction
+		(at 226.06 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2bdd51f0-dca4-46dc-943b-071d9be2eefb")
+	)
+	(junction
+		(at 53.34 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43ccb7c2-cb66-479a-89f9-5822665ca38d")
+	)
+	(junction
+		(at 228.6 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d462330-58a9-4e86-96e7-b30140255609")
+	)
+	(junction
+		(at 157.48 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66185a14-0e61-439f-871e-e680e8f2538b")
+	)
+	(junction
+		(at 144.78 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66543428-2211-4fed-b3a0-6bd21ade57cd")
+	)
+	(junction
+		(at 195.58 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7b89b014-7b8d-4b78-b5a1-aed0caba0995")
+	)
+	(junction
+		(at 162.56 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "838d8167-4b97-47f6-b80b-ddda1c635d5f")
+	)
+	(junction
+		(at 157.48 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84deebe3-5850-4291-b64c-1507bfdef7d4")
+	)
+	(junction
+		(at 76.2 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8abb2480-f1b6-4d10-aaa2-aab5d2859f3c")
+	)
+	(junction
+		(at 96.52 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9c0677d-bfcd-46db-8e0a-727a50942f8c")
+	)
+	(junction
+		(at 177.8 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b679863c-7e98-4a95-a708-6656d6b748c8")
+	)
+	(junction
+		(at 234.95 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b82370e7-d92b-4738-b42d-d4882149d0ca")
+	)
+	(junction
+		(at 99.06 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bdab25eb-fe08-427d-b44a-dfd612f94ce4")
+	)
+	(junction
+		(at 142.24 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca3ea6e9-a7bc-4be7-bf93-3c1939c4c5c1")
+	)
+	(junction
+		(at 182.88 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cad4961b-1c5d-4b4c-8758-f30527271de4")
+	)
+	(junction
+		(at 170.18 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf2922fb-d029-4991-8a99-8106cb1dd1fa")
+	)
+	(junction
+		(at 170.18 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d36bf2cc-0c8c-4c76-b6b4-e736ebd5ed08")
+	)
+	(junction
+		(at 147.32 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3ce48c6-8a85-4c66-bd7d-1141f1125fe6")
+	)
+	(junction
+		(at 241.3 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d57040e3-6c2f-4442-be9c-8304e7d892f4")
+	)
+	(junction
+		(at 182.88 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5d26f21-325d-46ee-8549-ebc8707086fd")
+	)
+	(junction
+		(at 234.95 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da047cfe-dd43-4428-9024-62d098359ede")
+	)
+	(junction
+		(at 76.2 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "deab371a-94b5-4ac7-bb4b-2b67168a33d0")
+	)
+	(junction
+		(at 182.88 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e531ca14-a31d-4814-a1bb-fb7b7fc76f9a")
+	)
+	(junction
+		(at 162.56 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec192e54-0251-44bd-94ec-2e769c95d4ef")
+	)
+	(no_connect
+		(at 137.16 107.95)
+		(uuid "17e13a48-4301-4ef6-9b29-a47182905ec0")
+	)
+	(wire
+		(pts
+			(xy 137.16 110.49) (xy 152.4 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "060c0106-277d-4165-88bd-9454e33d057a")
+	)
+	(wire
+		(pts
+			(xy 195.58 101.6) (xy 195.58 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "073ce344-d85e-44f8-9cb8-720e9b20cc26")
+	)
+	(wire
+		(pts
+			(xy 182.88 106.68) (xy 182.88 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "076a4673-bee6-4d11-9931-3b2146cd1bb3")
+	)
+	(wire
+		(pts
+			(xy 137.16 102.87) (xy 149.86 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1746f322-74c2-4e7e-8a26-4f344024a832")
+	)
+	(wire
+		(pts
+			(xy 76.2 123.19) (xy 76.2 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17ad9e74-56aa-4983-8826-b861c6b1b47e")
+	)
+	(wire
+		(pts
+			(xy 96.52 110.49) (xy 96.52 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22a5fb79-3c10-46d0-918b-876b579dddb0")
+	)
+	(polyline
+		(pts
+			(xy 124.46 30.48) (xy 124.46 172.72)
+		)
+		(stroke
+			(width 0.35)
+			(type dash)
+		)
+		(uuid "22cfff54-0d3c-44e0-bfd2-4982db54af1b")
+	)
+	(wire
+		(pts
+			(xy 76.2 78.74) (xy 76.2 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2486d79e-9d42-4e08-8cd2-436f89b37793")
+	)
+	(wire
+		(pts
+			(xy 76.2 97.79) (xy 76.2 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2574cec6-890a-4c1e-adef-c5c0c629d84c")
+	)
+	(wire
+		(pts
+			(xy 88.9 92.71) (xy 88.9 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bd2abc4-6cc1-4c35-a97a-8cfcd598f48b")
+	)
+	(wire
+		(pts
+			(xy 111.76 107.95) (xy 35.56 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d0be6f1-efbd-4da1-afbd-9baba5908be2")
+	)
+	(wire
+		(pts
+			(xy 137.16 95.25) (xy 147.32 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ece2a87-4d5c-444f-89f9-a63736f19c0b")
+	)
+	(wire
+		(pts
+			(xy 111.76 102.87) (xy 99.06 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4677a3c4-6268-4d91-bf40-4039c19d4030")
+	)
+	(wire
+		(pts
+			(xy 154.94 101.6) (xy 251.46 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50141d91-1748-4cae-ae49-b6d55d458e57")
+	)
+	(wire
+		(pts
+			(xy 101.6 95.25) (xy 101.6 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5576d701-1f51-4f68-974d-95ff7b05ca13")
+	)
+	(wire
+		(pts
+			(xy 226.06 90.17) (xy 226.06 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56090590-9914-4dbe-ad7b-4816a3a25107")
+	)
+	(wire
+		(pts
+			(xy 147.32 95.25) (xy 147.32 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eb509bf-a632-489b-9a8b-dcebbeca43e0")
+	)
+	(wire
+		(pts
+			(xy 261.62 106.68) (xy 261.62 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63a01b95-721c-4b80-91aa-a1be45048e39")
+	)
+	(wire
+		(pts
+			(xy 261.62 104.14) (xy 267.97 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65268775-ddaf-4e61-bcc5-d74dc64f2fca")
+	)
+	(wire
+		(pts
+			(xy 137.16 113.03) (xy 144.78 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a5cc357-1ca5-4ffc-8a23-afc6b9c6ef81")
+	)
+	(wire
+		(pts
+			(xy 267.97 106.68) (xy 264.16 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c4305ca-604d-46e0-9289-b8ff59b69a68")
+	)
+	(wire
+		(pts
+			(xy 182.88 93.98) (xy 182.88 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cd75068-7c5c-4f20-84f1-b942128d8386")
+	)
+	(wire
+		(pts
+			(xy 157.48 92.71) (xy 157.48 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e568180-0790-4197-969c-ab798ee6fb1e")
+	)
+	(wire
+		(pts
+			(xy 152.4 110.49) (xy 152.4 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77169c9d-a773-4415-8a00-4d7d26700a74")
+	)
+	(wire
+		(pts
+			(xy 170.18 92.71) (xy 170.18 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "794d4834-5e0e-4cef-8304-94705f6a7aec")
+	)
+	(wire
+		(pts
+			(xy 137.16 97.79) (xy 170.18 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b22f224-682a-4814-91e5-cb1d4e8a0d2b")
+	)
+	(wire
+		(pts
+			(xy 259.08 101.6) (xy 267.97 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b3cd158-776c-487f-8a3e-c66154537376")
+	)
+	(wire
+		(pts
+			(xy 111.76 95.25) (xy 101.6 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c93c67d-7896-4764-8c27-63eec0ddd232")
+	)
+	(wire
+		(pts
+			(xy 149.86 102.87) (xy 149.86 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "838f9f0a-13e3-414e-a8fd-1dc4c18dc512")
+	)
+	(wire
+		(pts
+			(xy 111.76 100.33) (xy 35.56 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87af597f-186d-46e4-bd63-29a2f8e0da79")
+	)
+	(wire
+		(pts
+			(xy 170.18 97.79) (xy 170.18 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c86dbf8-79b5-4ba3-9341-b80b7c4cfd03")
+	)
+	(wire
+		(pts
+			(xy 241.3 110.49) (xy 241.3 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8faa6623-bea1-48e7-b3fb-04776ef31d75")
+	)
+	(wire
+		(pts
+			(xy 66.04 78.74) (xy 66.04 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "912f05f1-9dba-4aca-9513-20e26e8efb4e")
+	)
+	(wire
+		(pts
+			(xy 157.48 78.74) (xy 157.48 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93e666bb-79a2-45b0-b90c-4a799f867eec")
+	)
+	(wire
+		(pts
+			(xy 222.25 90.17) (xy 226.06 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "964212cc-caac-465f-850f-56ef79cd3751")
+	)
+	(wire
+		(pts
+			(xy 137.16 100.33) (xy 142.24 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "969e0492-e22c-4a9d-8bc9-a0106c40f819")
+	)
+	(wire
+		(pts
+			(xy 149.86 106.68) (xy 251.46 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98b08b1d-4fe5-435f-9484-ec3880815a20")
+	)
+	(wire
+		(pts
+			(xy 142.24 100.33) (xy 142.24 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fe9a413-7c6a-4888-a6b0-1e8cd1f3d17b")
+	)
+	(wire
+		(pts
+			(xy 137.16 105.41) (xy 154.94 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1d81296-9815-41b6-9c3e-81bf925243e6")
+	)
+	(wire
+		(pts
+			(xy 147.32 78.74) (xy 147.32 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8ed8f55-8798-46ec-b938-d2bb60fdf1b8")
+	)
+	(wire
+		(pts
+			(xy 154.94 105.41) (xy 154.94 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9e1bb1e-97e8-4a2f-b730-4ebfe2d25515")
+	)
+	(wire
+		(pts
+			(xy 53.34 85.09) (xy 53.34 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abc22ca1-87e7-4e5a-9c82-c0b9b953fd23")
+	)
+	(wire
+		(pts
+			(xy 101.6 78.74) (xy 66.04 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac66b2e7-68fc-41d4-adaa-47d3eb1cffaa")
+	)
+	(wire
+		(pts
+			(xy 111.76 110.49) (xy 88.9 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b17a3b79-4850-441a-9150-fca878ac52fd")
+	)
+	(wire
+		(pts
+			(xy 76.2 105.41) (xy 76.2 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba47c3fe-937c-48ea-8d4d-e03be119a6fa")
+	)
+	(wire
+		(pts
+			(xy 111.76 97.79) (xy 76.2 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba87ae93-e4c8-4b87-8ca0-c55e998d9112")
+	)
+	(wire
+		(pts
+			(xy 76.2 92.71) (xy 76.2 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd3e056d-24e6-49ea-b642-12748e554078")
+	)
+	(wire
+		(pts
+			(xy 111.76 113.03) (xy 106.68 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c14c979d-9c0d-4038-80a8-aaa9e0bdd4de")
+	)
+	(wire
+		(pts
+			(xy 207.01 90.17) (xy 214.63 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7847cb8-5434-42c5-9453-37d43ca4a8f0")
+	)
+	(wire
+		(pts
+			(xy 53.34 100.33) (xy 53.34 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7b1c4f1-3dea-4a94-9567-7b83796c0579")
+	)
+	(wire
+		(pts
+			(xy 144.78 129.54) (xy 264.16 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb3947bc-c99f-423b-85f9-19497283662d")
+	)
+	(wire
+		(pts
+			(xy 170.18 78.74) (xy 170.18 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbe8cdd9-46fa-4316-8d03-f1ecf3da1b07")
+	)
+	(wire
+		(pts
+			(xy 106.68 113.03) (xy 106.68 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce5f994b-4826-4dcf-a8a1-c801d2b6b26a")
+	)
+	(wire
+		(pts
+			(xy 147.32 78.74) (xy 182.88 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d34aa75f-af55-4879-aa7f-71d07720482e")
+	)
+	(wire
+		(pts
+			(xy 99.06 102.87) (xy 99.06 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5caa412-4008-44a9-b387-ddb680d0cb24")
+	)
+	(wire
+		(pts
+			(xy 182.88 121.92) (xy 182.88 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de2e7748-fc05-4840-a0e5-8202fa3e548b")
+	)
+	(wire
+		(pts
+			(xy 182.88 78.74) (xy 182.88 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2db2c1c-1a66-4cfa-9964-e72778d377d0")
+	)
+	(wire
+		(pts
+			(xy 144.78 113.03) (xy 144.78 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e58c3911-f61a-4a76-a7b6-85cbe0a104bb")
+	)
+	(wire
+		(pts
+			(xy 111.76 105.41) (xy 35.56 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e674df68-f539-4e2f-b03a-2c4cea0f74a9")
+	)
+	(wire
+		(pts
+			(xy 264.16 106.68) (xy 264.16 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb3ad90d-0c44-4440-a67a-7a9ec89ae68d")
+	)
+	(wire
+		(pts
+			(xy 96.52 123.19) (xy 96.52 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef1d154b-28d2-4495-829a-906fd8b5c712")
+	)
+	(wire
+		(pts
+			(xy 259.08 106.68) (xy 261.62 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f383a144-5a62-4fcd-91e5-7498fe018358")
+	)
+	(wire
+		(pts
+			(xy 195.58 90.17) (xy 199.39 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffa585f1-fbb7-43f6-a142-bcdee23ab61e")
+	)
+	(wire
+		(pts
+			(xy 88.9 78.74) (xy 88.9 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffdb92fe-c5ea-41a9-8723-ca7eae961d2d")
+	)
+	(label "DMX1_XLR_A"
+		(at 260.35 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b915108-b7ed-45f2-ad51-377e9f30d21a")
+	)
+	(label "DMX1_B"
+		(at 167.64 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c3b2962-47d6-4b38-a2a6-c208101fab48")
+	)
+	(label "DMX1_A"
+		(at 167.64 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "36c3a80c-0199-438e-9157-77646c929869")
+	)
+	(label "DMX1_XLR_B"
+		(at 261.62 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cdcb82fa-c11e-4b02-822a-1ff3ec2151b4")
+	)
+	(hierarchical_label "TX"
+		(shape input)
+		(at 35.56 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "08f06c3a-a755-4dd7-af58-a35502cfa02c")
+	)
+	(hierarchical_label "RX"
+		(shape output)
+		(at 35.56 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1d18a2c8-bf3e-45d4-8dac-5d3050ac5b7e")
+	)
+	(hierarchical_label "DE"
+		(shape input)
+		(at 35.56 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "46a21c75-92d3-42de-80d3-021f5e6878f7")
+	)
+	(symbol
+		(lib_id "DMX-Node-4:R")
+		(at 255.27 106.68 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a5e8c5f-074c-400c-bd87-f10d8288e40f")
+		(property "Reference" "R32"
+			(at 255.27 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 255.27 111.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 255.27 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 255.27 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17888"
+			(at 255.27 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 255.27 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b807a08-4d3a-4580-94d5-ec794863a7a8")
+		)
+		(pin "2"
+			(uuid "76786733-ee86-470b-83eb-488f9968ddf5")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:C")
+		(at 96.52 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0bc66eda-60a4-4887-8042-46bf98715660")
+		(property "Reference" "C6"
+			(at 99.06 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 99.06 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 96.52 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 96.52 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 96.52 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cffef814-ddef-4bce-808d-3b6e80656ab6")
+		)
+		(pin "2"
+			(uuid "d90f651e-f865-44e0-9eaa-dd98f922c7f2")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:C")
+		(at 170.18 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e414012-9139-43a4-86ff-3aa446fe994e")
+		(property "Reference" "C8"
+			(at 172.72 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 172.72 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 170.18 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 170.18 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 170.18 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 170.18 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2dfaeca5-b490-4f7d-9cd5-ea1a5e89614e")
+		)
+		(pin "2"
+			(uuid "88f3e533-b883-4b26-aee3-babd1a82164f")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:TestPoint")
+		(at 228.6 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "16266082-3f6e-4ad2-9bf6-c6307ba98ce7")
+		(property "Reference" "TP6"
+			(at 228.6 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP_GND_ISO_1"
+			(at 228.6 122.555 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 228.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 228.6 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "N/A"
+			(at 228.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "PCB Pad ($0)"
+			(at 228.6 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "febf409f-574e-4ba7-9a87-13c42ac453e0")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:R")
+		(at 53.34 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ba754ba-7e69-4018-994b-7a16018f7ebd")
+		(property "Reference" "R8"
+			(at 55.88 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 55.88 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 53.34 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 53.34 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 53.34 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "576391f7-dd22-417f-89b8-9de795e4bac0")
+		)
+		(pin "2"
+			(uuid "642d7aaa-9d03-413c-a71f-e46d627b6895")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:GND")
+		(at 76.2 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1cf88ce3-1811-438b-832c-716541e3fda2")
+		(property "Reference" "#PWR023"
+			(at 76.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4bc22bca-8d26-411a-904d-1f2f38fc01a2")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:TestPoint")
+		(at 162.56 109.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "210af393-2b10-45a0-8a9a-4459c6c5b884")
+		(property "Reference" "TP8"
+			(at 162.56 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP_DMX1_B"
+			(at 162.56 113.665 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 162.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "N/A"
+			(at 162.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "PCB Pad ($0)"
+			(at 162.56 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d3ccb5b-81f9-4ade-ab9e-bc28bd76249c")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:R")
+		(at 76.2 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "31a220b8-f83a-4a8c-bb18-f5f870efe602")
+		(property "Reference" "R9"
+			(at 78.74 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 78.74 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 76.2 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 76.2 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 76.2 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "25af947a-6fe7-4b49-83b8-fece52ad6350")
+		)
+		(pin "2"
+			(uuid "a6aa2111-558b-4e63-ab6f-125192fb8c2c")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:C")
+		(at 76.2 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "470c0b40-2294-468c-b1e1-10750ba6d5bc")
+		(property "Reference" "C4"
+			(at 78.74 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 78.74 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 76.2 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 76.2 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 76.2 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b344480f-4c17-4c3e-bcbe-e412ab69e638")
+		)
+		(pin "2"
+			(uuid "d381a7d7-8513-4099-9036-669cf62e047b")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:GND")
+		(at 76.2 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e9819b7-7b92-42a9-8efe-476cb542e88e")
+		(property "Reference" "#PWR025"
+			(at 76.2 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c899d85-9e7b-410c-a968-c2f882bdc50c")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:R")
+		(at 182.88 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "776608af-d4f1-49c1-a66e-4c26b1e08dc0")
+		(property "Reference" "R10"
+			(at 185.42 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "270"
+			(at 185.42 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 182.88 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 182.88 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22966"
+			(at 182.88 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 182.88 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6420a31f-5446-467f-86aa-1c9cf180ca05")
+		)
+		(pin "2"
+			(uuid "6865d57e-f7f6-49e2-ad78-c64e84a6541a")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:R")
+		(at 218.44 90.17 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80e71b74-8b42-42df-b753-99379051a63b")
+		(property "Reference" "R12"
+			(at 218.44 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "120"
+			(at 218.44 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 218.44 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17901"
+			(at 218.44 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 218.44 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b9f9812-1ad8-4339-9f6e-77c403ca64c0")
+		)
+		(pin "2"
+			(uuid "e2af996b-946b-4c85-b3b5-55c45a1cc3cc")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:CA-IS3092VW")
+		(at 124.46 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "84cd948a-1f82-457c-b340-31390e4dd0d7")
+		(property "Reference" "U2"
+			(at 124.46 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CA-IS3092VW"
+			(at 124.46 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+			(at 124.46 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 124.46 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7422574"
+			(at 124.46 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Extended"
+			(at 124.46 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d40e338-62e1-45b7-bac4-9f46eebe8ad5")
+		)
+		(pin "2"
+			(uuid "7219b399-52cf-4fe9-9999-7ad5f768f971")
+		)
+		(pin "3"
+			(uuid "bff2744e-21f0-4bcc-a0e8-338fae909c8d")
+		)
+		(pin "4"
+			(uuid "91647e2c-71fa-4301-b5dc-6d84a36cc0d6")
+		)
+		(pin "5"
+			(uuid "024b93ab-3d9e-48b5-9fcb-79efded4811f")
+		)
+		(pin "6"
+			(uuid "8e1c2110-4cfa-47c9-81ff-3e2861a31c1a")
+		)
+		(pin "7"
+			(uuid "203708e1-319c-4a81-8573-2ea08aab187b")
+		)
+		(pin "8"
+			(uuid "ef2f52c1-505a-4342-98dc-78c680a24a4e")
+		)
+		(pin "9"
+			(uuid "2b7a980c-dd85-4f3b-9d68-6bd0a6920e3a")
+		)
+		(pin "10"
+			(uuid "d0454c46-3dca-4d83-b6e1-23ea3cf3d678")
+		)
+		(pin "11"
+			(uuid "31f9f5b5-3595-42d2-a0b7-d447914ff7a8")
+		)
+		(pin "12"
+			(uuid "38cea1bf-58a7-4a47-a905-f8f7662be785")
+		)
+		(pin "13"
+			(uuid "c291efae-f263-4ef4-870c-54ed79793019")
+		)
+		(pin "14"
+			(uuid "b0fec8bf-1532-4744-9c70-7e4ebfab2c9e")
+		)
+		(pin "15"
+			(uuid "db4fc1af-08e1-490f-9525-806a46489dae")
+		)
+		(pin "16"
+			(uuid "d6177495-987f-4940-94f9-d51e1be254a7")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:R")
+		(at 255.27 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8bfb52a8-cfd4-4ef3-a5a8-bd6eb636b93b")
+		(property "Reference" "R31"
+			(at 255.27 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 255.27 97.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 255.27 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 255.27 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17888"
+			(at 255.27 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 255.27 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e463c86-77d6-4772-80e3-b2f6dbaced20")
+		)
+		(pin "2"
+			(uuid "6077032f-ea71-4dd8-b1a2-495bb5ecefe3")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:GND")
+		(at 96.52 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8d53ed41-caad-4445-9b75-454228d54b30")
+		(property "Reference" "#PWR027"
+			(at 96.52 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cee7d72b-f796-464a-b3a6-46c4bccf49cc")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:+3V3")
+		(at 88.9 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8fe5fb45-5f25-47ca-9af3-7d4eada656e9")
+		(property "Reference" "#PWR026"
+			(at 88.9 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 88.9 106.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0aee2414-e7e2-4dfb-b363-3a76c495be69")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:C")
+		(at 157.48 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "92674f2a-605e-4ae9-a3cb-52d749071ea7")
+		(property "Reference" "C7"
+			(at 160.02 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 160.02 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 157.48 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 157.48 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 157.48 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 157.48 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d0c007a-ab42-4ead-9831-3b757f979066")
+		)
+		(pin "2"
+			(uuid "d9f23021-500c-4fa2-a90c-6ea944439e97")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:5V_DMX")
+		(at 66.04 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9493a130-9ec4-4085-905e-c7a1abfb2cbf")
+		(property "Reference" "#PWR022"
+			(at 66.04 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5V_DMX"
+			(at 66.04 70.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 66.04 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd955512-8f7a-41ed-ab01-0158a3b607a0")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:SM712")
+		(at 241.3 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "95f3812f-40e0-48aa-9077-46302b946a5c")
+		(property "Reference" "D9"
+			(at 241.3 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SM712"
+			(at 241.3 99.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 241.3 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2827658"
+			(at 241.3 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Extended"
+			(at 241.3 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c47f600d-ce32-4c49-bc10-8607dd9289fb")
+		)
+		(pin "2"
+			(uuid "2ee5ddc9-3011-4e9d-a497-0eabc611b303")
+		)
+		(pin "3"
+			(uuid "a85ee979-74f6-4b1d-b9df-436f2731fa7f")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:R")
+		(at 182.88 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98c3764a-86fa-4ea3-a25a-cf64ce04f098")
+		(property "Reference" "R11"
+			(at 185.42 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "270"
+			(at 185.42 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 182.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 182.88 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22966"
+			(at 182.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 182.88 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a7518c2-7947-4202-b986-208806c2105e")
+		)
+		(pin "2"
+			(uuid "e99f56f4-b0c4-4022-9fc4-4f0630099ac0")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:GND_ISO_1")
+		(at 170.18 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9c7f5975-5ba3-4612-93ac-8350d825a6c3")
+		(property "Reference" "#PWR030"
+			(at 170.18 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_ISO_1"
+			(at 170.18 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 170.18 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55b57c53-afc7-4e1b-b24f-19f7544746a3")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:C")
+		(at 88.9 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d6ab6d6-4d46-47a6-abcd-80c0f16739fc")
+		(property "Reference" "C5"
+			(at 91.44 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 91.44 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 88.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 88.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "Basic"
+			(at 88.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c354c4ba-f897-4f0c-8895-2f5402f9d00d")
+		)
+		(pin "2"
+			(uuid "c07dc855-8d67-4993-8543-0785627aaea7")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:TestPoint")
+		(at 177.8 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e69891f-13a5-4524-8586-1545d3025240")
+		(property "Reference" "TP5"
+			(at 177.8 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP_VISO_1"
+			(at 177.8 71.755 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 177.8 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "N/A"
+			(at 177.8 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "PCB Pad ($0)"
+			(at 177.8 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9af39c1-28ad-43eb-a667-b68f59771981")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:+3V3")
+		(at 53.34 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ab172725-4710-451c-ac2b-92e5ff9b264a")
+		(property "Reference" "#PWR024"
+			(at 53.34 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 53.34 75.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfb407b0-9351-42c0-89c2-1ce29720959a")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:XLR3_Female_PCB")
+		(at 274.32 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b9009a4e-9e40-4bf7-a77b-bd1bf2195915")
+		(property "Reference" "J2"
+			(at 274.32 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DMX_OUT_1"
+			(at 274.32 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Audio:Jack_XLR_Neutrik_NC3FAH_Horizontal"
+			(at 274.32 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 274.32 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 274.32 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "DNP"
+			(at 274.32 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "DNP (THT 3-pin XLR)"
+			(at 274.32 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a60b4a0-d094-42f3-84cf-cb1c6fb80009")
+		)
+		(pin "2"
+			(uuid "a8d91a22-849f-407d-bf36-756d1edd18c9")
+		)
+		(pin "3"
+			(uuid "8ebbd89a-cfce-4b10-9367-b07b7edd14d2")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:GND")
+		(at 106.68 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc3c6643-cc78-48aa-99b1-5cd8fb367361")
+		(property "Reference" "#PWR028"
+			(at 106.68 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 106.68 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 106.68 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "90b51fd6-5dca-4914-8611-65af28dbbb04")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:TestPoint")
+		(at 162.56 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bd92e18a-0d20-41f1-b2cb-f9c168ef6ca0")
+		(property "Reference" "TP7"
+			(at 162.56 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TP_DMX1_A"
+			(at 162.56 94.615 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 162.56 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "N/A"
+			(at 162.56 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "PCB Pad ($0)"
+			(at 162.56 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "708d48fe-2e37-4591-937a-6c8d7f9c3896")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:GND_ISO_1")
+		(at 152.4 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c5f771b7-0ce2-45d4-8194-bf46b5ecba5c")
+		(property "Reference" "#PWR031"
+			(at 152.4 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_ISO_1"
+			(at 152.4 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 152.4 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "532eba6a-fb60-421d-8c5e-65410831f720")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:SolderJumper_2_Bridged")
+		(at 203.2 90.17 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4a548fd-7fc5-4e5b-8d6f-cebcb63e2595")
+		(property "Reference" "JP1"
+			(at 203.2 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TERM_EN"
+			(at 203.2 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm"
+			(at 203.2 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 203.2 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "N/A"
+			(at 203.2 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB_Tier" "PCB Jumper ($0)"
+			(at 203.2 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe712974-8d0f-4bd8-8426-401d192ad75d")
+		)
+		(pin "2"
+			(uuid "c3eaeb60-7e52-4685-8ba6-12ab9aa4fb3e")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:VISO_1")
+		(at 147.32 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e29cee8a-73d9-4605-906c-1264894c2cf7")
+		(property "Reference" "#PWR029"
+			(at 147.32 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VISO_1"
+			(at 147.32 70.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef61038e-94bb-4b6e-a0bb-2d684e1f81cf")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMX-Node-4:GND_ISO_1")
+		(at 144.78 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3ebf4de-f622-4792-b46d-7b107876375c")
+		(property "Reference" "#PWR032"
+			(at 144.78 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_ISO_1"
+			(at 144.78 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 144.78 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ebe81da0-31a3-4035-9373-50b64bcc6c33")
+		)
+		(instances
+			(project "DMX-Node-4"
+				(path "/3c8fd7e3-3a42-4caf-8d64-93ad72d15d90/d38d5a45-8a55-459c-986b-8ce67f60f051"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
 )

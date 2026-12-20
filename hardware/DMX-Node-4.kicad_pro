@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -156,7 +162,7 @@
         "min_track_width": 0.2,
         "min_via_annular_width": 0.15,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -206,7 +212,14 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.25,
+        0.5,
+        0.6,
+        0.75,
+        0.8
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +246,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -243,7 +261,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1.2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -689,11 +707,23 @@
       },
       {
         "netclass": "Power_5V_Main",
-        "pattern": "Net-(J1-Pin_1)"
+        "pattern": "/DC_IN_RAW"
       },
       {
         "netclass": "Power_5V_Main",
-        "pattern": "Net-(D1-A)"
+        "pattern": "/DC_IN_FUSED"
+      },
+      {
+        "netclass": "Power_5V_Main",
+        "pattern": "/BUCK_SW"
+      },
+      {
+        "netclass": "Power_5V_Main",
+        "pattern": "/BUCK_VIN"
+      },
+      {
+        "netclass": "Power_5V_Main",
+        "pattern": "/BUCK_5V3"
       },
       {
         "netclass": "Power_3V3_Logic",
@@ -722,6 +752,22 @@
       {
         "netclass": "UI_LED_BTN",
         "pattern": "/BTN_CFG"
+      },
+      {
+        "netclass": "UI_LED_BTN",
+        "pattern": "/MCU_RUN"
+      },
+      {
+        "netclass": "UI_LED_BTN",
+        "pattern": "/GP28_EXP"
+      },
+      {
+        "netclass": "UI_LED_BTN",
+        "pattern": "/BUCK_BOOT"
+      },
+      {
+        "netclass": "UI_LED_BTN",
+        "pattern": "/BUCK_FB"
       },
       {
         "netclass": "UI_LED_BTN",
@@ -955,13 +1001,34 @@
       {
         "filename": "DMX-Node-4.kicad_sch",
         "name": "DMX-Node-4",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "3c8fd7e3-3a42-4caf-8d64-93ad72d15d90"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "3c8fd7e3-3a42-4caf-8d64-93ad72d15d90",
+      "DMX-Node-4"
+    ],
+    [
+      "d38d5a45-8a55-459c-986b-8ce67f60f051",
+      "DMX_Channel_1"
+    ],
+    [
+      "fe37ef1e-b844-49d1-8788-5972212ab547",
+      "DMX_Channel_2"
+    ],
+    [
+      "1e6bf5dd-aff8-46fc-bcc5-2f778cd96dd9",
+      "DMX_Channel_3"
+    ],
+    [
+      "d36da778-1627-4b5b-97a8-3e13d55a095a",
+      "DMX_Channel_4"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
