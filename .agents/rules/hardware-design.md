@@ -1,8 +1,7 @@
 ---
 trigger: glob
-globs:
-  - "hardware/**"
-description: Hardware design, KiCad 10, galvanic isolation, buck layout, and JLCPCB PCBA guardrails for TaktLight-DMX-Node.
+globs: "hardware/**"
+description: "Hardware design, KiCad 10, galvanic isolation, buck layout, and JLCPCB PCBA guardrails for TaktLight-DMX-Node."
 ---
 
 # Hardware Design Guardrails (`hardware/**`)
